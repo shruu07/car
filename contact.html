@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CONTACT US </title>
+
+</head>
+<style>
+    body{
+    padding: 0;
+    margin: 0;
+    background-image: url(images/bg\ car.avif);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.contfrom{
+    margin: 10px;
+    padding: 50px;
+    font-family: italic;
+    color: white;
+    text-align: center;
+}
+
+.contact-form{
+   
+    max-width: 700px;
+    padding: 10px;
+    box-sizing: border-box;
+    background: transparent;
+    border-color: white;
+}
+
+.contact-form-text{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: white;
+    border-radius: 50px;
+    margin: 16px 0;
+    border-style: solid;
+    background: transparent;
+    padding: 20px 40px;
+    outline-color: black;
+    color: white    ;
+    transition: 0.5s;
+
+}
+
+.contact-form-text:focus{
+    box-shadow: 0 0 4px 4px whitesmoke;
+
+}
+
+textarea.contact-form-text{
+    resize: none;
+    height: 120px;
+}
+
+.cont-form-btn{
+    float: center;
+    border: black;
+    background: hotpink;
+    color: white;
+    padding: 12px 50px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.cont-form-btn:hover{
+    background: red;
+}
+
+
+</style>
+<body>
+    
+
+<div class="contfrom">
+    
+    <form class="contact-form" action="contact.php" method="post">
+        <u><h1>CONTACT US</h1><br></u>
+            <input type="text" class="contact-form-text" placeholder="Enter Full Name" name="fullname" />
+
+            <input type="text" class="contact-form-text" placeholder="Enter Your Email" name="email" />
+
+            <input type="text" class="contact-form-text" placeholder="Enter Phone No." name="phoneno" />
+
+            <textarea cols="" rows="5" class="contact-form-text" placeholder="Enter Your Message" name="Message"></textarea>
+            
+            <input type="submit" class="cont-form-btn" value="Sumbit">
+    </form>
+</div>
+
+
+</body>
+</html>
